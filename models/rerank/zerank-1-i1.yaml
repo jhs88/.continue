@@ -1,0 +1,10 @@
+---
+name: Zerank 1 i1 4B
+version: 1.0.0
+schema: v1
+models:
+  - name: Zerank 1 i1 4B
+    provider: lmstudio
+    model: zerank-1-i1
+    roles:
+      - rerank

@@ -23,6 +23,8 @@ mcpServers:
   - uses: anthropic/memory-mcp
 
 context:
+  - uses: continuedev/file-context
+  - uses: continuedev/codebase-context
   - uses: continuedev/diff-context
   - provider: currentFile
   - uses: continuedev/terminal-context
@@ -37,4 +39,4 @@ context:
   - provider: repo-map
     params:
       includeSignatures: false # default true
-  # - provider: os
+  - provider: os

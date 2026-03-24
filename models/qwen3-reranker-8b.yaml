@@ -1,0 +1,10 @@
+---
+name: Qwen 3 Reranker 8b
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen 3 Reranker 8b
+    provider: lmstudio
+    model: qwen3-reranker-8b
+    roles:
+      - rerank

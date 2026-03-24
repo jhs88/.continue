@@ -1,0 +1,11 @@
+---
+name: Qwen 3 Coder 30b
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen 3 Coder 30B
+    provider: lmstudio 
+    model: qwen/qwen3-coder-30b
+    roles:
+      - chat
+      - edit 

@@ -1,0 +1,17 @@
+name: Supabase Elusa
+version: 0.0.3
+schema: v1
+
+mcpServers:
+  - name: Supabase Elusa
+    command: npx
+    args:
+      - -y
+      - "@supabase/mcp-server-supabase@latest"
+    env:
+      SUPABASE_URL: https://supabase.scherreik.com
+      SUPABASE_ACCESS_TOKEN: sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH
+      SUPABASE_PROJECT_REF: default 
+      # SUPABASE_ACCESS_TOKEN: ${secrets.SUPABASE_ELUSA_KEY:SUPABASE_ACCESS_TOKEN}
+      # SUPABASE_PROJECT_REF: ${secrets.SUPABASE_ELUSA_PROJECT_ID:SUPABASE_PROJECT_REF}
+

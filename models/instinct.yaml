@@ -1,0 +1,14 @@
+name: Instinct
+version: 1.0.2
+schema: v1
+models:
+  - name: Instinct
+    provider: lmstudio
+    model: instinct
+    apiBase: http://172.16.8.225:1234/v1
+    roles:
+      - autocomplete
+    defaultCompletionOptions:
+      temperature: 0
+      stop:
+        - <|im_end|>

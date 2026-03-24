@@ -1,0 +1,9 @@
+name: Default Background Agent
+version: 1.0.15
+schema: v1
+models:
+  - uses: file:///Users/joe/.continue/config.yaml
+
+rules:
+  - uses: continuedev/gh-pr-commit-workflow
+  - uses: continuedev/summarization

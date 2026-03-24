@@ -1,0 +1,8 @@
+.DS_Store
+.migrations
+.utils
+dev_data
+index
+sessions
+skills
+types

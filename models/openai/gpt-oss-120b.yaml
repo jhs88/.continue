@@ -1,0 +1,13 @@
+name: OpenAI's gpt-oss 120B
+version: 1.0.0
+schema: v1
+models:
+  - name: OpenAI's gpt-oss 120B
+    provider: lmstudio
+    apiBase: http://172.16.8.225:1234/v1
+    model: openai/gpt-oss-120b
+    roles:
+      - chat
+      - edit
+    capabilities:
+      - tool_use

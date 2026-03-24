@@ -1,0 +1,41 @@
+# To learn more, see the full config.yaml reference: https://docs.continue.dev/reference
+---
+name: LM Studio Config
+version: 1.0.0
+schema: v1
+# Define which models can be used
+# https://docs.continue.dev/customization/models
+# models:
+  # - name: Autodetect
+  #   provider: lmstudio
+  #   apiBase: http://172.16.8.225:1234/v1
+  #   model: AUTODETECT
+  #   roles:
+  #     - chat
+  #     - edit
+  #     - apply
+  #     - rerank
+  #     - embed
+  #     - autocomplete
+
+# MCP Servers that Continue can access
+# https://docs.continue.dev/customization/mcp-tools
+mcpServers:
+  - uses: anthropic/memory-mcp
+
+context:
+  # - uses: continuedev/diff-context
+  - provider: currentFile
+  # - uses: continuedev/terminal-context
+  - provider: open
+    params:
+      onlyPinned: true
+  - provider: tree
+  - provider: problems
+  - provider: debugger
+    params:
+      stackDepth: 3
+  - provider: repo-map
+    params:
+      includeSignatures: false # default true
+  # - provider: os
